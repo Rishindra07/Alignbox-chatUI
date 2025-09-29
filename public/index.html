@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alignbox Chat UI</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+</head>
+
+<body>
+    <div class="screen">
+        <header class="topbar">
+            <div class="top-bar">
+                <div class="left">
+                    <a href="javascript:history.back()"><i class="fas fa-arrow-left"></i> </a>
+
+                    <img src="./images/group_profile.jpg" alt="Group">
+                    <span>Fun Friday Group</span>
+                </div>
+                <div class="right">
+                    <div class="incognito">
+                        <a href="#toggle"><i class="bi bi-incognito"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </header>
+
+        <main id="chatArea" class="chat-area"></main>
+
+        <div class="anonymous-bar" id="incognitoNotice"
+            style=" color: #97A6B5; font-size: 0.9rem; padding: 25px; text-align:center;border: 1px solid #C5C5C54D">
+            <i class="bi bi-incognito"></i>Now you’re appearing as Anonymous!<i class="bi bi-incognito"></i>
+        </div>
+
+        <footer class="composer">
+            <div class="input-row">
+                <div class="input-wrapper">
+                    <input id="messageInput" placeholder="Type a message ..." />
+                    <i class="fas fa-camera input-icon left"></i>
+                    <i class="fas fa-paperclip input-icon right"></i>
+                </div>
+                <button id="sendBtn" class="send">➤</button>
+            </div>
+        </footer>
+
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
